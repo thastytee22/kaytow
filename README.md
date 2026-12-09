@@ -1,16 +1,47 @@
-# React + Vite
+# KAYTOW
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Where connections begin.
 
-Currently, two official plugins are available:
+KAYTOW is a worldwide dating and friendship web platform designed to help people discover meaningful connections across borders.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The platform brings together profile discovery, matching, and real-time communication in one seamless experience.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **User Authentication** – Secure account registration, login, and email verification.
+- **Profile Management** – Create and manage personal profiles and profile photos.
+- **Discovery** – Explore profiles and connect with people.
+- **Matching** – Like and pass on profiles, with mutual likes creating matches.
+- **Real-Time Messaging** – Communicate with matches through text and voice messages.
+- **Media Sharing** – Share photos and videos, including View Once media.
+- **Voice Notes** – Record and send voice messages.
+- **Read Receipts** – Optional message read-status functionality.
+- **Privacy and Safety** – Blocking, reporting, and account-management controls.
+- **Premium Features** – Additional features and subscription-based benefits.
 
-## Expanding the ESLint configuration
+## Technology Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Technology | Purpose |
+|---|---|
+| React | Frontend development |
+| JavaScript | Application logic |
+| Vite | Development and build tooling |
+| Supabase | Authentication, database, storage and realtime functionality |
+| CSS | Interface styling |
+| Git & GitHub | Version control and project management |
+
+## Project Goals
+
+KAYTOW aims to make connecting with people across geographical boundaries simple, accessible, and enjoyable, while prioritising user privacy and safety.
+
+## Development Status
+
+KAYTOW is under active development. Features and improvements are being introduced as the platform evolves.
+
+## Repository
+
+[View KAYTOW on GitHub](https://github.com/thastytee22/kaytow)
+
+---
+
+**KAYTOW — Where connections begin.**
