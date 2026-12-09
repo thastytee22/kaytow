@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="description"
+    content="KAYTOW — Where connections begin. Meet people, build meaningful connections, and discover something real." />
+
+  <title>KAYTOW — Where connections begin.</title>
+
+  <script>
+    (function () {
+      let preference = 'light';
+
+      try {
+        const saved = localStorage.getItem('velora-theme');
+
+        if (['light', 'dark', 'system'].includes(saved)) {
+          preference = saved;
+        }
+      } catch (error) {
+        preference = 'light';
+      }
+
+      let actualTheme = preference;
+
+      if (preference === 'system') {
+        actualTheme = window.matchMedia(
+          '(prefers-color-scheme: dark)'
+        ).matches ? 'dark' : 'light';
+      }
+
+      document.documentElement.setAttribute(
+        'data-theme',
+        actualTheme
+      );
+    })();
+  </script>
+
+  <style>
+    html {
+      background-color: #F5F0E8;
+      color-scheme: light;
+    }
+
+    body,
+    #root {
+      background-color: #F5F0E8;
+      color: #252323;
+      min-height: 100vh;
+    }
+
+    html[data-theme="dark"] {
+      background-color: #181617;
+      color-scheme: dark;
+    }
+
+    html[data-theme="dark"] body,
+    html[data-theme="dark"] #root {
+      background-color: #181617;
+      color: #F3ECE8;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>

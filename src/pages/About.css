@@ -1,0 +1,266 @@
+.about-page {
+    color: var(--text-color, inherit);
+}
+
+.about-loading {
+    min-height: 70vh;
+}
+
+/* Shared elements */
+
+.about-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    opacity: 0.65;
+    margin-bottom: 20px;
+}
+
+.about-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 30px;
+    border-radius: 30px;
+    background: var(--text-color, #222);
+    color: var(--bg-color, white);
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.about-button:hover {
+    transform: translateY(-3px);
+    opacity: 0.85;
+}
+
+.about-section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.about-section-heading h2 {
+    font-size: clamp(30px, 4vw, 45px);
+    line-height: 1.2;
+    margin: 0;
+}
+
+/* Visitor hero */
+
+.about-hero,
+.about-member-hero {
+    min-height: 430px;
+    padding: 100px 8%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: var(--card-bg, transparent);
+}
+
+.about-hero h1,
+.about-member-hero h1 {
+    max-width: 850px;
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.08;
+    margin: 0 0 24px;
+}
+
+.about-hero h1 span,
+.about-member-hero h1 span {
+    font-style: italic;
+}
+
+.about-hero>p:not(.about-label),
+.about-member-hero>p:not(.about-label) {
+    max-width: 620px;
+    line-height: 1.8;
+    opacity: 0.8;
+}
+
+/* Visitor story */
+
+.about-story {
+    padding: 90px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.about-story h2,
+.about-welcome h2 {
+    font-size: clamp(30px, 4vw, 46px);
+    line-height: 1.2;
+    margin: 0;
+}
+
+.about-story>p,
+.about-welcome>p:not(.about-label) {
+    line-height: 1.9;
+    opacity: 0.8;
+    margin: 0;
+}
+
+/* Member welcome */
+
+.about-welcome {
+    padding: 85px 10%;
+    text-align: center;
+}
+
+.about-welcome h2 {
+    max-width: 750px;
+    margin: 0 auto 22px;
+}
+
+.about-welcome>p:not(.about-label) {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+/* Values and feature cards */
+
+.about-values,
+.about-member-features,
+.about-member-values {
+    padding: 90px 8%;
+    background: var(--card-bg, transparent);
+}
+
+.about-values-grid,
+.about-beliefs-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.about-values-grid article,
+.about-beliefs-grid article {
+    padding: 28px 22px;
+    border: 1px solid var(--border-color, rgba(128, 128, 128, 0.25));
+    border-radius: 16px;
+    transition: transform 0.2s ease;
+}
+
+.about-values-grid article:hover,
+.about-beliefs-grid article:hover {
+    transform: translateY(-4px);
+}
+
+.about-values-grid article span {
+    display: block;
+    margin-bottom: 28px;
+    opacity: 0.55;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.about-values-grid h3,
+.about-beliefs-grid h3 {
+    font-size: 19px;
+    margin: 0 0 14px;
+}
+
+.about-values-grid p,
+.about-beliefs-grid p {
+    line-height: 1.7;
+    opacity: 0.75;
+    font-size: 14px;
+}
+
+.about-values-grid article a {
+    display: inline-block;
+    margin-top: 12px;
+    color: inherit;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.about-values-grid article a:hover {
+    text-decoration: underline;
+}
+
+/* Member beliefs */
+
+.about-beliefs-grid {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+/* Final sections */
+
+.about-cta,
+.about-member-cta {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.about-cta h2,
+.about-member-cta h2 {
+    max-width: 750px;
+    margin: 0 auto 18px;
+    font-size: clamp(30px, 4vw, 46px);
+    line-height: 1.2;
+}
+
+.about-cta>p:not(.about-label),
+.about-member-cta>p:not(.about-label) {
+    opacity: 0.75;
+    line-height: 1.7;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+
+    .about-values-grid,
+    .about-beliefs-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 800px) {
+    .about-story {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 65px 7%;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .about-hero,
+    .about-member-hero {
+        min-height: 380px;
+        padding: 75px 7%;
+    }
+
+    .about-welcome {
+        padding: 65px 7%;
+    }
+
+    .about-values,
+    .about-member-features,
+    .about-member-values {
+        padding: 65px 7%;
+    }
+
+    .about-values-grid,
+    .about-beliefs-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-values-grid article,
+    .about-beliefs-grid article {
+        padding: 24px;
+    }
+
+    .about-cta,
+    .about-member-cta {
+        padding: 75px 7%;
+    }
+}
